@@ -1,0 +1,13 @@
+# Local documentation preview tools and generated output
+.local/
+node_modules/
+__pycache__/
+
+# Credentials and local configuration must not enter this public reference
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+service-account*.json
